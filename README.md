@@ -1,4 +1,4 @@
-# Task Board Application
+```````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````# Task Board Application
 
 A Kanban-style task management application built with Next.js, TypeScript, Tailwind CSS, and Zustand.
 
@@ -16,7 +16,7 @@ A Kanban-style task management application built with Next.js, TypeScript, Tailw
 - **Framework**: Next.js 14 (App Router)
 - **Styling**: Tailwind CSS, Shadcn UI
 - **State Management**: Zustand
-- **Drag & Drop**: @dnd-kit
+- **Drag & Drop**: @dnd-kit 
 - **Forms**: React Hook Form + Zod
 - **Testing**: Vitest
 
